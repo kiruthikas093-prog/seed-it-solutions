@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T10:36:41.732Z"
+    },
+    "Q0.2": {
+      "questionId": "Q0.2",
+      "title": "Print Newline Escape Sequence",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.2-print-newline-escape-sequence",
+      "lastSolvedAt": "2026-12-16T16:12:42.210Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T10:36:41.732Z"
+  "lastSynced": "2026-12-16T16:12:42.210Z"
 }
