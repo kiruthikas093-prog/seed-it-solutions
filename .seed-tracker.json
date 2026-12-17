@@ -182,8 +182,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal",
       "lastSolvedAt": "2026-12-17T15:58:24.117Z"
+    },
+    "Q0.16": {
+      "questionId": "Q0.16",
+      "title": "Zero Padded Integer Formatting",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.16-zero-padded-integer-formatting",
+      "lastSolvedAt": "2026-12-17T15:58:38.044Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:58:32.928Z"
+  "lastSynced": "2026-12-17T15:58:38.044Z"
 }
