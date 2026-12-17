@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-17%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-16-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-18%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-17-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 17 solutions
+- **JAVA**: 18 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) |
 | 2026-12-17 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
 | 2026-12-17 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) |
 | 2026-12-17 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
@@ -35,7 +36,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (17 Problems)</b></summary>
+<summary><b>Level 1 (18 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -51,6 +52,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.15 — Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) `Easy` · java
 - [Q0.16 — Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) `Easy` · java
 - [Q0.17 — Octal or Hexadecimal to Decimal](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) `Easy` · java
+- [Q0.18 — Format Float with Variable Precision](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) `Easy` · java
 - [Q0.20 — Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) `Easy` · java
 - [Q0.21 — Format Two Numbers with Width Padding](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) `Easy` · java
 - [Q0.23 — Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) `Easy` · java
