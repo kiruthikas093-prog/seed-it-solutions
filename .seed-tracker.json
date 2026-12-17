@@ -195,8 +195,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.16-zero-padded-integer-formatting",
       "lastSolvedAt": "2026-12-17T15:58:38.044Z"
+    },
+    "Q0.21": {
+      "questionId": "Q0.21",
+      "title": "Format Two Numbers with Width Padding",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding",
+      "lastSolvedAt": "2026-12-17T15:58:47.178Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:58:38.044Z"
+  "lastSynced": "2026-12-17T15:58:47.179Z"
 }
