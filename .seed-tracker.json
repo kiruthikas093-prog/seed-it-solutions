@@ -156,8 +156,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
       "lastSolvedAt": "2026-12-17T15:32:48.765Z"
+    },
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
+      "lastSolvedAt": "2026-12-17T15:43:22.143Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:32:48.765Z"
+  "lastSynced": "2026-12-17T15:43:22.143Z"
 }
