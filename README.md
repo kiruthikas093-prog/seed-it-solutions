@@ -14,13 +14,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) |
 | 2026-12-17 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
 | 2026-12-17 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) |
 | 2026-12-17 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.14-ascii-code-to-character) |
 | 2026-12-17 | [Q0.12 - Product of Two Integers](./Problems/Level-1/General/Q0.12-product-of-two-integers) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.12-product-of-two-integers) |
 | 2026-12-17 | [Q0.13 - Area of a Circle](./Problems/Level-1/General/Q0.13-area-of-a-circle) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.13-area-of-a-circle) |
-| 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-17 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/General/Q0.10-check-odd-or-even-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.10-check-odd-or-even-number) |
 | 2026-12-17 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) |
 | 2026-12-17 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.3-print-percent-symbols) |
