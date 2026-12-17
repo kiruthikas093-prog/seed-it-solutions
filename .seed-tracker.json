@@ -130,8 +130,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-17T14:35:39.117Z"
+    },
+    "Q0.12": {
+      "questionId": "Q0.12",
+      "title": "Product of Two Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.12-product-of-two-integers",
+      "lastSolvedAt": "2026-12-17T14:35:45.992Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:35:39.117Z"
+  "lastSynced": "2026-12-17T14:35:45.992Z"
 }
