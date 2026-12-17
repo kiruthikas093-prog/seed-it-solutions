@@ -221,8 +221,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
       "lastSolvedAt": "2026-12-17T16:00:35.614Z"
+    },
+    "Q0.18": {
+      "questionId": "Q0.18",
+      "title": "Format Float with Variable Precision",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.18-format-float-with-variable-precision",
+      "lastSolvedAt": "2026-12-17T16:00:43.447Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:00:35.614Z"
+  "lastSynced": "2026-12-17T16:00:43.447Z"
 }
