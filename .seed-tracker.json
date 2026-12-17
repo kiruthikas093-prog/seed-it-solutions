@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
       "lastSolvedAt": "2026-12-17T14:35:22.620Z"
+    },
+    "Q0.13": {
+      "questionId": "Q0.13",
+      "title": "Area of a Circle",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.13-area-of-a-circle",
+      "lastSolvedAt": "2026-12-17T14:35:30.790Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:35:22.620Z"
+  "lastSynced": "2026-12-17T14:35:30.790Z"
 }
