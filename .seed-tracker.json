@@ -299,8 +299,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator",
       "lastSolvedAt": "2026-12-18T15:25:01.304Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-18T15:25:09.552Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T15:25:01.304Z"
+  "lastSynced": "2026-12-18T15:25:09.552Z"
 }
