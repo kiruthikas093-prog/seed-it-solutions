@@ -247,8 +247,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
       "lastSolvedAt": "2026-12-17T16:00:52.736Z"
+    },
+    "Q0.44": {
+      "questionId": "Q0.44",
+      "title": "Valid Triangle by Three Sides",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides",
+      "lastSolvedAt": "2026-12-18T15:23:45.464Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:00:52.736Z"
+  "lastSynced": "2026-12-18T15:23:45.464Z"
 }
