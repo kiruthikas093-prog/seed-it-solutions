@@ -325,8 +325,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.43-student-pass-or-fail-status",
       "lastSolvedAt": "2026-12-18T15:25:16.656Z"
+    },
+    "Q0.76": {
+      "questionId": "Q0.76",
+      "title": "Consecutive Number Triangle Pattern",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T12:49:31.366Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T15:25:16.656Z"
+  "lastSynced": "2026-12-22T12:49:31.366Z"
 }
