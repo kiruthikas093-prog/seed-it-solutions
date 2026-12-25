@@ -391,9 +391,9 @@
       "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
       "lastSolvedAt": "2026-12-24T15:13:31.139Z"
     },
-    "Q0.177": {
-      "questionId": "Q0.177",
-      "title": "Print First and Last Digits of a Number",
+    "Q0.181": {
+      "questionId": "Q0.181",
+      "title": "Check Palindrome Number",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -401,10 +401,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
-      "lastSolvedAt": "2026-12-25T14:32:34.319Z"
+      "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
+      "lastSolvedAt": "2026-12-25T14:32:35.754Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T14:32:34.320Z"
+  "lastSynced": "2026-12-25T14:32:35.754Z"
 }
