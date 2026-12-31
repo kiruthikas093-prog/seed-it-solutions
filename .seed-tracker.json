@@ -481,8 +481,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.269-most-frequent-character-in-string",
       "lastSolvedAt": "2026-12-31T15:55:41.587Z"
+    },
+    "Q0.227": {
+      "questionId": "Q0.227",
+      "title": "Reverse Second Half of Array",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.227-reverse-second-half-of-array",
+      "lastSolvedAt": "2026-12-31T15:55:45.408Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-31T15:55:41.587Z"
+  "lastSynced": "2026-12-31T15:55:45.408Z"
 }
